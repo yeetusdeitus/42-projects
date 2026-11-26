@@ -1,38 +1,23 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_is.c                                            :+:      :+:    :+:   */
+/*   ft_strlen.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: miqaomar <miqaelomar85@gmail.com>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/23 16:07:15 by miqaomar          #+#    #+#             */
-/*   Updated: 2026/11/23 16:07:15 by miqaomar         ###   ########.fr       */
+/*   Created: 2026/11/26 15:55:27 by miqaomar          #+#    #+#             */
+/*   Updated: 2026/11/26 16:57:26 by miqaomar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void    ft_isalpha(int  c)
+size_t	ft_strlen(const char *s)
 {
-        return ((c >= 'A' && c <= 'Z') || (c >= 'a' && c <= 'z'));
-}
+	size_t	i;
 
-void    ft_isdigit(int  c)
-{
-        return (c >= '0' && c <= '9');
-}
-
-void    ft_isalnum(int  c)
-{
-        return (ft_isalpha(c) || ft_isdigit(c));
-}
-
-void    ft_isascii(int  c)
-{
-        return (c >= 0 && c <= 127);
-}
-
-void    isprint(int c)
-{
-        return (c >= 32 && c <= 126)
+	i = 0;
+	while (s[i])
+		i++;
+	return (i);
 }

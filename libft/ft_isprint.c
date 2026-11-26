@@ -1,23 +1,21 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_str.c                                           :+:      :+:    :+:   */
+/*   ft_isprint.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: miqaomar <miqaelomar85@gmail.com>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/23 16:35:14 by miqaomar          #+#    #+#             */
-/*   Updated: 2026/11/23 16:35:14 by miqaomar         ###   ########.fr       */
+/*   Created: 2026/11/26 15:53:13 by miqaomar          #+#    #+#             */
+/*   Updated: 2026/11/26 16:56:54 by miqaomar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-size_t ft_strlen(const char *s)
+int	ft_isprint(int c)
 {
-    size_t i;
-
-    i = 0;
-    while (s[i])
-        i++;
-    return (i);
+	if (c >= 33 && c <= 126)
+		return (1);
+	else
+		return (0);
 }
