@@ -1,7 +1,9 @@
 NAME = libft.a
 
-cc = cc
-cflags = -Wall -Wextra -Werror
+CC = cc
+CFLAGS = -Wall -Wextra -Werror
+AR = ar rcs
+
 SRCS = ft_atoi ft_bzero ft_calloc ft_isalnum ft_isalpha ft_isascii \
 	ft_isdigit ft_isprint ft_itoa ft_memchr ft_memcmp \
 	ft_memcpy ft_memmove ft_memset ft_putchar_fd ft_putendl_fd \
@@ -13,6 +15,22 @@ SRCS = ft_atoi ft_bzero ft_calloc ft_isalnum ft_isalpha ft_isascii \
 	ft_lstadd_back ft_lstdelone ft_lstclear ft_lstiter \
 	ft_lstmap \
 
-	$(NAME): $(OBJS)
-		ar rcs $(NAME) $(OBJS)
+OBJS = $(SRCS:.c=.o)
 
+all: $(NAME)
+
+$(NAME): $(OBJS)
+	$(ar) $(NAME) $(OBJS)
+
+%.o: %.c
+	$(CC) $(CFLAGS) -c $< -o $@
+
+clean:
+	rm -f $(OBJS)
+
+fclean: clean
+	rm -f $(NAME)
+
+re: fclean all
+
+.PHONY: all clean fclean re
