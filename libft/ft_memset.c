@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memset.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: miomar <miomar@student.42kl.edu.my>        +#+  +:+       +#+        */
+/*   By: miqaomar <miqaomar@student.42kl.edu.my>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/27 16:46:24 by miqaomar          #+#    #+#             */
-/*   Updated: 2026/11/27 20:10:03 by miomar           ###   ########.fr       */
+/*   Created: 2026/11/30 15:48:12 by miqaomar          #+#    #+#             */
+/*   Updated: 2026/11/30 15:53:14 by miqaomar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,7 @@
 void	*ft_memset(void *s, int c, size_t num)
 {
 	unsigned char	*pt;
-	size_t			i;	
+	size_t			i;
 
 	i = 0;
 	pt = (unsigned char *)s;
