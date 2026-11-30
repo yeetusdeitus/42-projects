@@ -3,16 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   ft_toupper.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: miqaomar <miqaelomar85@gmail.com>          +#+  +:+       +#+        */
+/*   By: miomar <miomar@student.42kl.edu.my>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 18:35:25 by miqaomar          #+#    #+#             */
-/*   Updated: 2026/11/26 21:13:40 by miqaomar         ###   ########.fr       */
+/*   Updated: 2026/11/27 23:37:56 by miomar           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	toupper(int c)
+int	ft_toupper(int c)
 {
 	if (c >= 'a' && c <= 'z')
 		c = c - 32;
