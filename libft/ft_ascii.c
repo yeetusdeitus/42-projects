@@ -5,19 +5,14 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: miqaomar <miqaomar@student.42kl.edu.my>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-<<<<<<< HEAD
-/*   Created: 2026/11/26 15:48:32 by miqaomar          #+#    #+#             */
-/*   Updated: 2026/11/30 15:36:02 by miqaomar         ###   ########.fr       */
-=======
-/*   Created: 2026/11/30 15:47:33 by miqaomar          #+#    #+#             */
-/*   Updated: 2026/11/30 15:52:14 by miqaomar         ###   ########.fr       */
->>>>>>> e6e7ee3644eaebcca07cb4a947646ec073c696d4
+/*   Created: 2026/11/30 16:06:53 by miqaomar          #+#    #+#             */
+/*   Updated: 2026/11/30 16:08:18 by miqaomar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libgft.h"
+#include "libft.h"
 
-int	ft_isascii(int c)
+int	ft_ascii(int n)
 {
 	if (c >= 0 && c <= 127)
 		return (1);
