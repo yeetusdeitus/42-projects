@@ -6,7 +6,7 @@
 /*   By: miqaomar <miqaomar@student.42kl.edu.my>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 18:38:04 by miqaomar          #+#    #+#             */
-/*   Updated: 2026/12/02 19:50:05 by miqaomar         ###   ########.fr       */
+/*   Updated: 2026/12/03 15:11:29 by miqaomar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,10 +17,15 @@
 # include <unistd.h>
 # include <stdlib.h>
 
-typedef struct s_list
-{
-	void			*content;
-	struct s_list	*next;
-}	t_list;
+/*	chars	*/
+int	ft_isalpha(int c);
+int	ft_isdigit(int c);
+int	ft_isalnum(int c);
+int	ft_isascii(int c);
+int	ft_isprint(int c);
+int	ft_toupper(int c);
+int	ft_tolower(int c);
+
+/*	strings	*/
 
 #endif
