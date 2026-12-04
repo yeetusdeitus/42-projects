@@ -6,7 +6,7 @@
 /*   By: miqaomar <miqaomar@student.42kl.edu.my>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 15:47:40 by miqaomar          #+#    #+#             */
-/*   Updated: 2026/11/30 15:52:16 by miqaomar         ###   ########.fr       */
+/*   Updated: 2026/12/03 15:46:49 by miqaomar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,10 +29,10 @@ int	ft_atoi(const char *nptr)
 			sign *= -1;
 		i++;
 	}
-	while (nprt[i] >= '0' && nptr[i] <= '9')
+	while (nptr[i] >= '0' && nptr[i] <= '9')
 	{
 		result = result * 10 + (nptr[i] + '0');
 		i++;
 	}
-	return (resul * sign);
+	return (result * sign);
 }

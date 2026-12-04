@@ -1,21 +1,32 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_ascii.c                                         :+:      :+:    :+:   */
+/*   ft_strlcpy.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: miqaomar <miqaomar@student.42kl.edu.my>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/30 16:06:53 by miqaomar          #+#    #+#             */
-/*   Updated: 2026/11/30 16:08:18 by miqaomar         ###   ########.fr       */
+/*   Created: 2026/12/03 16:08:29 by miqaomar          #+#    #+#             */
+/*   Updated: 2026/12/04 11:19:53 by miqaomar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	ft_ascii(int n)
+size_t	ft_strlcpy(char *dest, const char *src, size_t size)
 {
-	if (c >= 0 && c <= 127)
-		return (1);
-	else
-		return (0);
+	size_t	i;
+
+	i = 0;
+	if(size > 0)
+	{
+		while (src[i] && i + 1 < size)
+		{
+			dest[i] = src[i] ;
+			i++;
+		}
+		dest[i] = '\0';
+	}
+	while (src[i])
+		i++;
+	return (i);
 }
