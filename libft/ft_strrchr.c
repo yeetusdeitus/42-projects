@@ -6,7 +6,7 @@
 /*   By: miqaomar <miqaomar@student.42kl.edu.my>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 16:32:27 by miqaomar          #+#    #+#             */
-/*   Updated: 2026/12/02 16:03:53 by miqaomar         ###   ########.fr       */
+/*   Updated: 2026/12/18 15:04:42 by miqaomar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,15 +14,17 @@
 
 char	*ft_strrchr(const char *str, int c)
 {
-	int	i;
+	int		i;
+	char	end;
 
 	i = 0;
-	while (s[i])
+	end = (char)c;
+	while (str[i])
 		i++;
 	while (i >= 0)
 	{
-		if (s[i] == (char)c)
-			return ((char *)&s[i]);
+		if (str[i] == end)
+			return ((char *)&str[i]);
 		i--;
 	}
 	return (NULL);

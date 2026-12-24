@@ -6,7 +6,7 @@
 /*   By: miqaomar <miqaomar@student.42kl.edu.my>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 15:48:06 by miqaomar          #+#    #+#             */
-/*   Updated: 2026/11/30 15:53:14 by miqaomar         ###   ########.fr       */
+/*   Updated: 2026/12/12 03:02:47 by miqaomar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 int	ft_isprint(int c)
 {
-	if (c >= 33 && c <= 126)
+	if (c >= 32 && c <= 126)
 		return (1);
 	else
 		return (0);

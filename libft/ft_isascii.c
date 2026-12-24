@@ -6,13 +6,13 @@
 /*   By: miqaomar <miqaomar@student.42kl.edu.my>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 15:45:46 by miqaomar          #+#    #+#             */
-/*   Updated: 2026/12/03 15:45:59 by miqaomar         ###   ########.fr       */
+/*   Updated: 2026/12/14 22:07:27 by miqaomar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	ft_ascii(int c)
+int	ft_isascii(int c)
 {
 	if (c >= 0 && c <= 127)
 		return (1);
