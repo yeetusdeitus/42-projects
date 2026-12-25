@@ -6,7 +6,7 @@
 /*   By: miqaomar <miqaomar@student.42kl.edu.my>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/22 15:42:07 by miqaomar          #+#    #+#             */
-/*   Updated: 2026/12/22 17:39:14 by miqaomar         ###   ########.fr       */
+/*   Updated: 2026/12/25 16:18:14 by miqaomar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,7 @@ static int	numcount(int n)
 	while (n != 0)
 	{
 		n = n / 10;
-		len ++;
+		len++;
 	}
 	return (len);
 }
@@ -50,6 +50,7 @@ char	*ft_itoa(int n)
 	{
 		len--;
 		str[len] = (num % 10) + '0';
+		num = num / 10;
 	}
 	return (str);
 }

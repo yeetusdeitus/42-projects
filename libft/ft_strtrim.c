@@ -6,13 +6,14 @@
 /*   By: miqaomar <miqaomar@student.42kl.edu.my>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 15:26:31 by miqaomar          #+#    #+#             */
-/*   Updated: 2026/12/20 23:00:43 by miqaomar         ###   ########.fr       */
+/*   Updated: 2026/12/25 16:27:16 by miqaomar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
 char	*ft_strtrim(char const *s1, char const *set)
+
 {
 	size_t	len;
 	size_t	i;
